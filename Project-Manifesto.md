@@ -1,0 +1,5 @@
+Welcome to the official repository for the single-player Quake map, Devil's Run, a map focused solely on player's ability to run, shoot, and engage in platforming on a straightforward gauntlet.
+
+The overall intention of the map is to put players in a situation where they have to think two steps ahead of the terrain in front of them, and what enemies or obstacles could appear before them as they rush to the end, constantly shooting for a better time on every new try. As such the map is set in an underground cavern, teeming with technology old and new and complimented by horrible creatures. The enclosed space restricts players from getting distracted by anything that could be extraneous, demanding their attention on what lies right in front of them on the next part of the gauntlet. With Quake's speed, this hopefully leads to a sense of freneticism and excitement as the player barrels through challenge and shoots for better time on subsequent runs.
+
+This is all about marrying speed, skill, and reaction timing. Hopefully you've got all these, 'cus you're gonna need them.
