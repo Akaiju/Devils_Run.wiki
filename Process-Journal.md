@@ -1,1 +1,5 @@
-placeholder
+# 4/23/2020
+
+Alright, let's go. I went back and forth for the longest time about what kind of map I wanted to do, and how much I wanted to challenge myself. I wanted to try something more open, but also felt like plotting out a more linear experience could be fun as well. Linear levels get some eye-rolling, for sure (I do it too), so I would need something to spice it up and make it something unique. [My last project] (https://github.com/Akaiju/Quake_Multiplayer_Map) was very much influenced by my experience with shooters like Halo's open multiplayer concepts, and so I followed that line again and quickly recalled one of my favorite community game types: deathball. Players spawned into an obstacle course and are pursued by a rolling deathball that instantly kills on contact, so they need to make it to the end of the gauntlet alive. 
+
+Suddenly, I knew what I had to do. And so, here it is; Devil's Run, presented in its rough 2D top-down view that it exists as right now. The angles will be an interesting challenge to take on, as will enemy placement and the ever-present "deathball" (which I'm still mulling over).  I'm ready to get to it ASAP.
