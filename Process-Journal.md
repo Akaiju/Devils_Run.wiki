@@ -8,3 +8,8 @@ Deathball was really fun and unique and my first real introduction to obstacle c
 
 I had to reorganize the map a whole lot to break things up and introduce more of a sense of flow... and because I ran into some kind of error that caused the map to un-render past a specific point that I couldn't exactly fix. So I made the map shorter and began to break it up into various sections. Even before that I was still extremely wary of making one long stretch of geometry that just continued on and on, so this might actually work to my benefit. Now there's more emphasis on obstacles, skilled play and combat rather than just free running. Plus, it can allow me to set a theme for that particular section that could play out through the rooms, blending combat and platforming potentially. Right now I'm just kind of improvising and adapting as I go, and will update the top-down map accordingly. For now, here's where I am.
 ![](https://i.imgur.com/HcKLNHJ.png)
+
+# 4/30/20
+
+I feel like I've gotten to a point where I'm mostly happy with the map layout. It's short yet sweet, with lots of skill-based gameplay and platforming that seems like a decent obstacle course. To me, at least; here's hoping the first round of playtests gives me some valuable information on how to tweak things if I need to. In the meantime, here's a quick screengrab of the new layout I came up with and [here is a new video walkthrough!](https://youtu.be/Dd4P0hRmXnU)!
+![](https://i.imgur.com/lEr0Cie.png)
