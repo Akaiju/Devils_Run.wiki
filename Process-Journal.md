@@ -22,3 +22,6 @@ These updates are more infrequent than my last venture, probably because I just 
 ![](https://i.imgur.com/Z55RVsb.png)
 ![](https://i.imgur.com/Dauwveh.png)
 ![](https://i.imgur.com/Vb8Pdi3.png)
+
+### EDIT
+I made a little [video walkthrough](https://youtu.be/vNT5mfy_8zw) of what I've gotten done so far! Watch it maybe? 
