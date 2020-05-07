@@ -13,3 +13,12 @@ I had to reorganize the map a whole lot to break things up and introduce more of
 
 I feel like I've gotten to a point where I'm mostly happy with the map layout. It's short yet sweet, with lots of skill-based gameplay and platforming that seems like a decent obstacle course. To me, at least; here's hoping the first round of playtests gives me some valuable information on how to tweak things if I need to. In the meantime, here's a quick screengrab of the new layout I came up with and [here is a new video walkthrough!](https://youtu.be/Dd4P0hRmXnU)!
 ![](https://i.imgur.com/lEr0Cie.png)
+
+# 5/7/20
+
+These updates are more infrequent than my last venture, probably because I just get too lost in working on this thing and hitting milestones much slower. But I digress; for now, I've come up with enemy placements and laid out my entities in what I think to be a compelling arrangement, as well as some slight tweaking of geometry and obstacle placement. In playtesting, one of the most frequently cited points of contention that the platforming was far too "precision-based"  in that there was little margin for error. I adjusted some platforms to be more generous and tried to spruce them up by interspersing enemies in a few instances so that they're more engaging. So for now I feel as though I hit a good balance with running and gunning like Quake is accustomed too with just enough platforming to be a proper gauntlet.
+![](https://i.imgur.com/hzfCGga.png) 
+![](https://i.imgur.com/wl1Mm2J.png)
+![](https://i.imgur.com/Z55RVsb.png)
+![](https://i.imgur.com/Dauwveh.png)
+![](https://i.imgur.com/Vb8Pdi3.png)
