@@ -25,3 +25,15 @@ These updates are more infrequent than my last venture, probably because I just 
 
 ### EDIT
 I made a little [video walkthrough](https://youtu.be/vNT5mfy_8zw) of what I've gotten done so far! Watch it maybe? 
+
+# 5/13/20
+
+Playtests thus far have been incredibly positive, which admittedly is a shock. No one is adverse to the primary conceit of the level, nor are they put-off by the linearity. I guess my efforts paid off. Even so, I felt it was a tad too linear, a bit more than I was bargaining for... so I decided to try and mix it up. The newest addition to the level before texturing is this small enclosed subterranean gaol, that's dimly lit and filled with more enemies and a divergent path system that has different challenges on either end. It's not as fleshed out as I would like it to be, however with my limited time on the project I feel it's just enough to mix things up a fair bit.
+Enemy layout got a tiny bit of an update, with a lot of focus placed on "encounter-based" enemy placement; that is, enemies are not wandering around as fodder to shoot while moving, instead they've been place strategically to force the player into using the environment around them to survive. Zombies will harass from at the bottom of a pit, soldiers and ogres will ambush, demons will flank, wizards can interrupt platforming, etc. My particular favorite is running in a carousel around a shambler, breaking line of sight to avoid its lightning hitscan attacks. It's simple but I think there's merit in simplicity.
+That all being said... it's done. The textures are added, lighting is done, enemies and teleporters are refined. Overall, I'm extremely happy. Now I'm gonna have to go through, run some real quick balance checks.
+
+![](https://i.imgur.com/XmSqSCl.png)
+![](https://i.imgur.com/eZqfUyD.png)
+![](https://i.imgur.com/C4dhNqs.png)
+![](https://i.imgur.com/IuB3Ght.png)
+![](https://i.imgur.com/4QK7MvQ.png)
