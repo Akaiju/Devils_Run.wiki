@@ -12,6 +12,8 @@ I had to reorganize the map a whole lot to break things up and introduce more of
 # 4/30/20
 
 I feel like I've gotten to a point where I'm mostly happy with the map layout. It's short yet sweet, with lots of skill-based gameplay and platforming that seems like a decent obstacle course. To me, at least; here's hoping the first round of playtests gives me some valuable information on how to tweak things if I need to. In the meantime, here's a quick screengrab of the new layout I came up with and [here is a new video walkthrough!](https://youtu.be/Dd4P0hRmXnU)!
+![](https://i9.ytimg.com/vi/Dd4P0hRmXnU/mqdefault.jpg?time=1589469564686&sqp=CPTA9fUF&rs=AOn4CLB-avfPg3Dm5AEtF_Q_dgYpIn7qAg)
+
 ![](https://i.imgur.com/lEr0Cie.png)
 
 # 5/7/20
@@ -24,7 +26,8 @@ These updates are more infrequent than my last venture, probably because I just 
 ![](https://i.imgur.com/Vb8Pdi3.png)
 
 ### EDIT
-I made a little [video walkthrough](https://youtu.be/vNT5mfy_8zw) of what I've gotten done so far! Watch it maybe? 
+I made a little [video walkthrough](https://youtu.be/vNT5mfy_8zw) of what I've gotten done so far! Watch it maybe?
+![](https://i9.ytimg.com/vi/vNT5mfy_8zw/mqdefault.jpg?time=1589469564686&sqp=CPTA9fUF&rs=AOn4CLCsvwWVEA0uE__yBbX4jdC7-gHAbg) 
 
 # 5/13/20
 
@@ -37,3 +40,8 @@ That all being said... it's done. The textures are added, lighting is done, enem
 ![](https://i.imgur.com/C4dhNqs.png)
 ![](https://i.imgur.com/IuB3Ght.png)
 ![](https://i.imgur.com/4QK7MvQ.png)
+
+# 5/14/20
+
+Put together a video walkthrough of the thing! Give it a watch maybe? Other than that, I think it's all done here!
+![](https://i9.ytimg.com/vi/ZMD3wvAtWns/mqdefault.jpg?time=1589469564685&sqp=CPTA9fUF&rs=AOn4CLD6o4Fjc6A0RpToxZK3MBt6w31FFw) [CLICK THIS](https://youtu.be/ZMD3wvAtWns)
